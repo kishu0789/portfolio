@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krishna Thummar — Graphic & Motion Graphics Designer</title>
+<meta name="description" content="Portfolio of Krishna Thummar, graphic designer and motion graphics designer.">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#0c0c0e;--bg2:#141417;--line:#2a2a30;--tx:#f3f1ec;--mut:#a3a19b;--ac:#ff5a36;--ac2:#c8ff3d;--on:#0c0c0e;--on2:#0c0c0e;--s-bg:#F3EFE5;--s-fg:#171717;--s-ac:#A83225;--s-mut:#5f5a50;--s-ln:#d9d2c1;--s-card:#faf7ef;--s-bg2:#ECE5D4;--s-bg3:#E6DDC9;--s-deco:#A83225;--s-on:#fff;--s-hb:#121212;--s-hbon:#f6f1e7;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--bg)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:Impact,"Arial Narrow Bold","Helvetica Neue",Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:110px 0;position:relative}
+.eyebrow{font:600 12px/1 monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);margin-bottom:18px;display:block}
+/* loader */
+#loader{position:fixed;inset:0;background:var(--bg);z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+#loader b{font:400 clamp(48px,12vw,140px)/1 Impact,Arial,sans-serif;letter-spacing:.02em}
+#bar{width:min(260px,60vw);height:2px;background:var(--line)}#bar i{display:block;height:100%;width:0;background:var(--ac)}
+/* nav */
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;mix-blend-mode:normal;background:linear-gradient(var(--bg),transparent)}
+nav .logo{font:400 22px Impact,Arial,sans-serif;text-decoration:none;letter-spacing:.05em}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);transition:color .2s}
+nav ul a:hover,nav ul a:focus-visible{color:var(--tx)}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);padding:8px 14px;border-radius:99px;font:inherit;font-size:12px;letter-spacing:.12em;cursor:pointer}
+/* hero */
+#hero{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:120px 0 80px}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+#hero .wrap{position:relative;z-index:2;pointer-events:none}
+#hero .wrap>*{pointer-events:auto}
+#hero h1{font-size:clamp(64px,13vw,210px)}
+#hero h1 span{display:block;overflow:hidden}
+#hero h1 span i{display:block;font-style:normal;transform:translateY(110%)}
+#hero h1 .o{-webkit-text-stroke:2px var(--tx);color:transparent}
+.role{font:600 clamp(12px,1.6vw,15px)/1.5 monospace;letter-spacing:.18em;text-transform:uppercase;margin:26px 0 14px;color:var(--ac2)}
+.intro{max-width:520px;color:var(--mut);font-size:17px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:16px 30px;border-radius:99px;text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;border:1px solid var(--tx);background:none;color:var(--tx);cursor:pointer;font-family:inherit;will-change:transform}
+.btn.p{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--ac2);outline-offset:3px}
+.marq{position:absolute;bottom:18px;left:0;right:0;z-index:1;overflow:hidden;white-space:nowrap;opacity:.35;font:400 20px Impact,Arial,sans-serif;letter-spacing:.1em}
+.marq div{display:inline-block;animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* about */
+#about .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:start}
+#about h2{font-size:clamp(44px,7vw,100px)}
+#about p{color:var(--mut);font-size:18px;margin:0 0 20px}
+#about .abh{font:700 11px/1.4 monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);margin:26px 0 8px}
+.pillars{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.pillars div{padding:18px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:15px}
+.pillars b{font:600 12px monospace;color:var(--ac);letter-spacing:.15em}
+/* work */
+#work{background:var(--bg2)}
+#work h2{font-size:clamp(44px,8vw,120px);margin-bottom:34px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px}
+.tab{background:none;border:1px solid var(--line);color:var(--mut);padding:11px 22px;border-radius:99px;font:600 12px inherit;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;font-family:inherit}
+.tab[aria-pressed=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.card{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#101013;cursor:pointer;padding:0;text-align:left;color:inherit;font-family:inherit;transition:transform .35s,border-color .35s;perspective:600px}
+.card:hover,.card:focus-visible{transform:translateY(-6px);border-color:var(--ac)}
+.ph{position:absolute;inset:0;display:grid;place-items:center;transition:transform .6s}
+.card:hover .ph{transform:scale(1.07)}
+.ph svg{width:62%;height:auto;filter:drop-shadow(0 0 22px var(--g))}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:50px 20px 20px;background:linear-gradient(transparent,rgba(8,8,10,.92))}
+.cap small{font:600 11px monospace;letter-spacing:.18em;color:var(--ac2);text-transform:uppercase}
+.cap h3{font-size:28px;margin-top:6px}
+.num{position:absolute;top:16px;right:18px;font:600 12px monospace;color:var(--mut)}
+/* modal */
+#modal{position:fixed;inset:0;z-index:80;background:rgba(6,6,8,.92);display:none;align-items:center;justify-content:center;padding:24px}
+#modal.on{display:flex}
+.mbox{width:min(1000px,100%);max-height:92vh;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:1.3fr 1fr}
+.mbox .ph{position:relative;min-height:340px}
+.mbox .info{padding:34px}
+.mbox h3{font-size:46px;margin:8px 0 16px}
+.mbox p{color:var(--mut)}
+.mbox .tip{font:12px/1.6 monospace;border:1px dashed var(--line);padding:12px;border-radius:8px;color:var(--mut);margin-top:20px}
+.x{float:right;background:none;border:1px solid var(--line);color:var(--tx);border-radius:99px;padding:8px 16px;cursor:pointer;font:inherit;font-size:12px;letter-spacing:.12em}
+/* tools */
+#tools h2{font-size:clamp(44px,8vw,120px);margin-bottom:50px}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tool{border:1px solid var(--line);border-radius:16px;padding:34px 18px;text-align:center;background:var(--bg2);transition:transform .4s,border-color .4s,box-shadow .4s}
+.tool:hover{transform:translateY(-10px) rotate(-2deg);border-color:var(--c);box-shadow:0 14px 50px -18px var(--c)}
+.tool i{display:grid;place-items:center;width:78px;height:78px;margin:0 auto 18px;border-radius:20px;background:var(--c);color:#0c0c0e;font:normal 400 34px Impact,Arial,sans-serif}
+.tool span{font-size:14px;letter-spacing:.06em}
+/* contact */
+#contact{text-align:center;overflow:hidden}
+#contact h2{font-size:clamp(50px,11vw,170px)}
+#contact p{max-width:480px;margin:24px auto 34px;color:var(--mut)}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:38px}
+.links a{padding:12px 22px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);transition:.25s}
+.links a:hover{color:var(--tx);border-color:var(--tx)}
+footer{padding:30px 24px;text-align:center;color:var(--mut);font-size:12px;border-top:1px solid var(--line)}
+/* cursor */
+#cur{position:fixed;top:0;left:0;width:14px;height:14px;border:1.5px solid var(--ac2);border-radius:50%;z-index:120;pointer-events:none;transform:translate(-50%,-50%);transition:width .2s,height .2s,background .2s;display:none}
+#cur.h{width:54px;height:54px;background:rgba(200,255,61,.12)}
+@media(hover:hover) and (pointer:fine){#cur{display:block}}
+.rv{opacity:0;transform:translateY(40px)}
+@media(max-width:900px){
+ nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px 24px;gap:18px;border-bottom:1px solid var(--line)}
+ nav ul.on{display:flex}#burger{display:block}
+ #about .grid,.mbox{grid-template-columns:1fr}.tl{grid-template-columns:repeat(2,1fr)}section{padding:80px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#hero h1 span i{transform:none}}
+</style>
+<style>
+/* graphic designer sections (from portfolio 2, restyled to match) */
+
+.gd{--ff:"DM Sans","Helvetica Neue",Arial,sans-serif;--fs:"Playfair Display",Georgia,serif;box-sizing:border-box;}
+.gd *,.gd *::before,.gd *::after{box-sizing:inherit}
+.gd{scroll-behavior:smooth;background:var(--bg)}
+.gd{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 var(--ff);transition:background .4s,color .4s;overflow-x:hidden;padding-left:0}
+.gd h1,.gd h2,.gd h3{font-family:var(--fs);font-weight:900;line-height:.95;margin:0}
+.gd a{color:inherit}
+.gd button{font:inherit;color:inherit}
+.gd :focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.gd .g-wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.gd section{padding:100px 0;scroll-margin-top:10px}
+.gd .g-eye{font:700 11px/1 var(--ff);letter-spacing:.22em;text-transform:uppercase;color:var(--ac);display:block;margin-bottom:20px}
+.gd .g-pill{border:1px solid var(--ln);background:var(--bg2);border-radius:99px;padding:8px 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.gd .g-tile{position:relative;overflow:hidden;container-type:size;border:0;padding:0;background:var(--a2);border-radius:6px;display:block}
+.gd .g-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gd .g-art{position:absolute;inset:0;background:var(--b);color:var(--f);font-family:var(--fs);overflow:hidden;transition:transform .7s}
+.gd .g-card:hover .g-art,.gd .g-pst:hover .g-art{transform:scale(1.06)}
+.gd .g-art b{position:absolute;font-weight:900;line-height:.8;font-size:80cqw;left:-4cqw;bottom:-6cqw}
+.gd .g-art i{position:absolute}
+.gd .g-v1 b{left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);font-size:42cqw}
+.gd .g-v1 i{inset:14%;border:2.5cqw solid currentColor;border-radius:50%}
+.gd .g-v2 b{font-size:50cqw;left:auto;right:4cqw;bottom:6cqw}
+.gd .g-v2 i{inset:0 0 42% 0;background:repeating-linear-gradient(90deg,currentColor 0 5cqw,transparent 5cqw 10cqw)}
+.gd .g-v3 b{font-style:italic;font-size:70cqw;left:auto;right:2cqw;top:-8cqw;bottom:auto}
+.gd .g-v3 i{left:8%;right:8%;bottom:24%;height:1cqw;background:currentColor}
+.gd .g-art small{position:absolute;left:7cqw;bottom:6cqw;font:700 4.4cqw/1.25 var(--ff);letter-spacing:.14em;text-transform:uppercase;max-width:72%}
+.gd #g-wall{padding:90px 0;overflow:hidden;background:var(--bg2);border-block:1px solid var(--ln)}
+.gd #g-wall h2{font-size:clamp(44px,8vw,120px);margin-bottom:40px}
+.gd .g-row{overflow:hidden;margin-top:22px}
+.gd .g-track{display:flex;width:max-content;animation:gdgo 70s linear infinite}
+.gd .g-row.g-r2 .g-track{animation:gdgo 46s linear infinite reverse}
+.gd .g-row.g-r1 .g-track{animation-direction:reverse}
+.gd .g-row:hover .g-track,.gd .g-row:focus-within .g-track{animation-play-state:paused}
+@keyframes gdgo{to{transform:translateX(-50%)}}
+.gd .g-pst{flex:none;width:210px;margin-right:22px;aspect-ratio:3/4;transition:transform .35s;cursor:pointer}
+.gd .g-pst:nth-child(3n){aspect-ratio:2/3}
+.gd .g-row.g-r2 .g-pst{width:180px}
+.gd .g-pst:hover{transform:scale(1.05)}
+.gd #g-work h2{font-size:clamp(44px,8vw,120px);margin-bottom:30px}
+.gd .g-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:46px}
+.gd .g-tabs button{border:1px solid var(--ln);background:none;border-radius:99px;padding:10px 18px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--mut)}
+.gd .g-tabs button[aria-pressed=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.gd .g-cat{margin-bottom:80px}
+.gd .g-ch{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--tx);padding-top:14px;margin-bottom:24px}
+.gd .g-ch h3{font-size:clamp(26px,3.4vw,44px)}
+.gd .g-ch span{font:700 12px var(--ff);letter-spacing:.2em;color:var(--mut)}
+.gd .g-grid{display:grid;gap:18px}
+.gd .g-g-sq{grid-template-columns:repeat(4,1fr)}
+.gd .g-g-sq .g-card{aspect-ratio:1}
+.gd .g-g-wide{grid-template-columns:1.4fr 1fr}
+.gd .g-g-wide .g-card{aspect-ratio:16/10}
+.gd .g-g-wide .g-card:nth-child(even){margin-top:50px}
+.gd .g-g-port{grid-template-columns:repeat(4,1fr)}
+.gd .g-g-port .g-card{aspect-ratio:3/4}
+.gd .g-g-port .g-card:nth-child(odd){margin-top:36px}
+.gd .g-g-land{grid-template-columns:repeat(2,1fr)}
+.gd .g-g-land .g-card{aspect-ratio:4/3}
+.gd .g-g-mix{grid-template-columns:repeat(6,1fr);grid-auto-rows:170px}
+.gd .g-g-mix .g-card{grid-column:span 2}
+.gd .g-g-mix .g-card:first-child{grid-column:span 4;grid-row:span 2}
+.gd .g-card{cursor:pointer;color:inherit;text-align:left}
+.gd .g-cp{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-size:13px;opacity:0;transform:translateY(8px);transition:.3s}
+.gd .g-card:hover .g-cp,.gd .g-card:focus-visible .g-cp{opacity:1;transform:none}
+.gd #g-modal{position:fixed;inset:0;z-index:90;background:#000d;display:none;align-items:center;justify-content:center;padding:22px}
+.gd #g-modal.g-on{display:flex}
+.gd .g-mb{width:min(980px,100%);max-height:92vh;overflow:auto;background:var(--bg);border:1px solid var(--ln);border-radius:14px;display:grid;grid-template-columns:1fr 1fr}
+.gd .g-mb .g-tile{aspect-ratio:3/4;border-radius:0;max-height:80vh}
+.gd .g-mi{padding:32px}
+.gd .g-mi h3{font-size:42px;margin:6px 0 14px}
+.gd .g-mi p{color:var(--mut)}
+.gd .g-note{font:12px/1.6 monospace;border:1px dashed var(--ln);border-radius:8px;padding:12px;margin-top:18px;color:var(--mut)}
+.gd .g-rv{opacity:0;transform:translateY(36px);transition:opacity .8s,transform .8s}
+.gd .g-rv.g-in{opacity:1;transform:none}
+@media(max-width:900px){.gd{padding-left:0}
+.gd .g-mb{grid-template-columns:1fr}
+.gd .g-g-sq,.gd .g-g-port{grid-template-columns:repeat(2,1fr)}
+.gd .g-g-wide,.gd .g-g-land{grid-template-columns:1fr}
+.gd .g-g-wide .g-card:nth-child(even){margin-top:0}
+.gd section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){.gd *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.gd .g-row{overflow-x:auto}
+.gd .g-rv{opacity:1;transform:none}}
+.gd{--ln:var(--line);--a1:var(--ac);--t1:var(--on);--a2:var(--line);--t2:var(--tx);--a3:var(--ac2);--t3:var(--on2);--a4:var(--tx);--t4:var(--bg);--ff:"Helvetica Neue",Arial,sans-serif;--fs:Impact,"Arial Narrow Bold","Helvetica Neue",Arial,sans-serif;color-scheme:dark}
+.gd h1,.gd h2,.gd h3,.gd .g-art b{font-weight:400}
+.gd .g-eye{font:600 12px/1 monospace;letter-spacing:.2em;margin-bottom:18px}
+.gd .g-pill{border:1px solid var(--ln);background:none;border-radius:99px;padding:8px 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap">
+<style>
+/* graphic designer hero (from portfolio 2) */
+.gh{--bg:var(--s-bg);--bg2:var(--s-card);--tx:var(--s-fg);--mut:var(--s-mut);--ln:var(--s-ln);--ac:var(--s-hb);--on:var(--s-hbon);--a1:var(--s-fg);--t1:var(--s-bg);--a2:var(--s-bg3);--t2:var(--s-fg);--a3:var(--s-mut);--t3:var(--s-bg);--a4:var(--s-card);--t4:var(--s-fg);--ff:"DM Sans","Helvetica Neue",Arial,sans-serif;--fs:"Playfair Display",Georgia,serif;color-scheme:light}
+.gh section{min-height:100vh;display:flex;align-items:center;padding:110px 0 80px;background:var(--bg);color:var(--tx);font-family:var(--ff)}
+.gh .g-wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;width:100%}
+.gh h1{font:900 clamp(48px,8.2vw,130px)/.95 var(--fs);text-transform:none;letter-spacing:-.02em;margin:0}
+.gh h1 em{font-style:italic;display:block;margin-left:.6em}
+.gh .g-eye{font:700 11px/1 var(--ff);letter-spacing:.22em;text-transform:uppercase;color:var(--tx);margin-bottom:20px}
+.gh .g-tag{font:italic 700 clamp(20px,2.4vw,30px)/1.3 var(--fs);margin:28px 0 12px}
+.gh .g-lead{color:var(--mut);max-width:520px;font-size:16px;margin:0}
+.gh .g-hbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.gh .g-hb{display:inline-block;padding:15px 28px;border-radius:99px;border:1px solid var(--tx);text-decoration:none;font:700 12px var(--ff);letter-spacing:.16em;text-transform:uppercase;color:var(--tx);transition:transform .25s}
+.gh .g-hb.g-hp{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.gh .g-hb:hover{transform:translateY(-3px)}
+.gh .g-hv{position:relative;height:min(62vh,520px)}
+.gh .g-hv .g-tile{position:absolute;width:56%;aspect-ratio:3/4;box-shadow:0 20px 50px -20px #0008}
+.gh .g-hv .g-tile:nth-child(1){left:0;top:0;transform:rotate(-4deg)}
+.gh .g-hv .g-tile:nth-child(2){right:0;bottom:0;transform:rotate(3deg);width:60%}
+.gh .g-art b{font-weight:900}
+@media(max-width:900px){.gh .g-wrap{grid-template-columns:1fr}.gh .g-hv{height:380px}}
+</style>
+<style>
+/* About as a separate page (opened by Get to know me / About) */
+body:not(.sub) #about{display:none}
+body.sub>header,body.sub>section:not(#about),body.sub>footer,body.sub>.gd{display:none!important}
+body.sub #about{padding-top:150px;min-height:100vh}
+body.sub #about .rv{opacity:1!important;transform:none!important}
+.abback{display:none}
+body.sub .abback{display:inline-block;margin-bottom:26px;font:600 12px monospace;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--ac2)}
+</style>
+<style>
+/* premium About page (cream / black / brick red) */
+#about.ab{--c:var(--s-bg);--k:var(--s-fg);--r:var(--s-ac);--m:var(--s-mut);--l:var(--s-ln);--f:var(--s-card);background:var(--c);color:var(--k);font-family:"DM Sans","Helvetica Neue",Arial,sans-serif;padding-bottom:0}
+#about .abback{color:var(--r)}
+#about .ab-w{max-width:1160px;margin:0 auto;padding:0 28px}
+#about .ab-s{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--l)}
+#about .ab-n{display:block;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--r);margin-bottom:18px}
+#about .ab-h{font:900 clamp(38px,6vw,84px)/1 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.02em;margin:0;color:var(--k)}
+#about .ab-h em,#about .ab-big em{font-style:italic;color:var(--r)}
+#about .ab-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,6vw,90px);align-items:center;padding-bottom:clamp(60px,8vw,110px)}
+#about .ab-hero .ab-h{font-size:clamp(54px,9vw,140px);line-height:.95}
+#about .ab-line{display:block;height:2px;width:0;background:var(--r);margin:30px 0 0;transition:width 1.2s .35s cubic-bezier(.2,.7,.2,1)}
+#about .in .ab-line{width:96px}
+#about .ab-lead{font-size:clamp(17px,1.5vw,20px);line-height:1.75;color:var(--m);max-width:540px;margin:28px 0 0}
+#about .ab-card{background:var(--f);border:1px solid var(--l);border-radius:20px;padding:12px 30px;box-shadow:0 30px 60px -40px color-mix(in srgb,var(--s-fg) 33%,transparent)}
+#about .ab-card div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--l)}
+#about .ab-card div:last-child{border:0}
+#about .ab-card dt{font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--r)}
+#about .ab-card dd{margin:0;font:italic 700 22px/1.2 "Playfair Display",Georgia,serif;text-align:right}
+#about .ab-two{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+#about .ab-edu{position:relative;overflow:hidden;background:var(--f);border:1px solid var(--l);border-radius:20px;padding:34px}
+#about .ab-big{display:block;font:900 clamp(70px,11vw,150px)/.9 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.03em;color:var(--r);margin:0 0 18px}
+#about .ab-edu p{margin:0;padding:14px 0;border-top:1px solid var(--l);font:italic 700 clamp(19px,2vw,24px)/1.3 "Playfair Display",Georgia,serif;color:var(--k)}
+#about .ab-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:44px}
+#about .ab-t{background:var(--f);border:1px solid var(--l);border-radius:18px;padding:28px 24px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s,background .4s,color .4s,border-color .4s}
+#about .ab-t b{font:900 54px/1 "Playfair Display",Georgia,serif;color:var(--r);transition:color .4s}
+#about .ab-t span{font:700 14px/1.3 "DM Sans",Arial,sans-serif;letter-spacing:.06em}
+#about a.ab-t{color:inherit;text-decoration:none;cursor:pointer}#about a.ab-t:focus-visible{outline:2px solid var(--r);outline-offset:4px}#about a.ab-t span::after{content:" \2192";opacity:.55}
+#about .ab-t:hover{transform:translateY(-8px);background:var(--k);color:var(--c);border-color:var(--k)}
+#about .ab-t:hover b{color:var(--c)}
+#about .ab-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+#about .ab-chips span{border:1px solid var(--k);border-radius:99px;padding:12px 24px;font:italic 700 clamp(17px,1.8vw,22px)/1 "Playfair Display",Georgia,serif;transition:background .3s,color .3s,transform .3s;cursor:default}
+#about .ab-chips span:hover{background:var(--r);border-color:var(--r);color:var(--s-on);transform:translateY(-3px)}
+#about .ab-dark{background:var(--k);color:var(--c);border-top:0}
+#about .ab-q{position:relative;font:italic 700 clamp(28px,4.4vw,60px)/1.2 "Playfair Display",Georgia,serif;margin:0;max-width:980px}
+#about .ab-q:before{content:"\201C";display:block;font:900 clamp(90px,14vw,190px)/.6 "Playfair Display",Georgia,serif;color:var(--r);margin-bottom:18px}
+#about .ab-links{margin-top:40px;border-top:1px solid var(--k)}
+#about .ab-links a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid var(--l);text-decoration:none;color:var(--k);transition:padding .4s,color .3s}
+#about .ab-links small{font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--r)}
+#about .ab-links b{font:italic 700 clamp(20px,3vw,38px)/1.2 "Playfair Display",Georgia,serif;overflow-wrap:anywhere;text-align:right}
+#about .ab-links a:hover{padding-left:16px;color:var(--r)}
+#about .ab-end{text-align:center;padding:clamp(90px,13vw,170px) 0}
+#about .ab-end .ab-h{font-size:clamp(40px,8.4vw,122px);line-height:1.02}
+#about .ab-end .ab-h em{display:block}
+#about .ar{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+#about .ar.in{opacity:1;transform:none}
+@media(max-width:860px){#about .ab-hero,#about .ab-two{grid-template-columns:1fr}#about .ab-links a{flex-direction:column;align-items:flex-start;gap:10px}#about .ab-links b{text-align:left}}
+@media(prefers-reduced-motion:reduce){#about .ar{opacity:1;transform:none;transition:none}#about .ab-line{width:96px;transition:none}}
+@media(max-width:560px){#about .ab-tools{grid-template-columns:1fr 1fr}#about .ab-t{min-height:150px;padding:22px 18px}#about .ab-t b{font-size:42px}}
+#about .ab-w{position:relative;z-index:1}
+#about .ab-s,#about .ab-hero{position:relative}
+#about .ab-s{overflow:hidden}
+#about .ab-deco{position:absolute;z-index:-1;pointer-events:none}
+#about .ab-bf{width:clamp(40px,5.5vw,80px);height:auto;color:var(--s-deco);fill:currentColor;opacity:.9;animation:abfl 7s ease-in-out infinite}
+#about .ab-fl{width:clamp(70px,10vw,140px);height:auto;color:var(--s-deco);fill:none;stroke:currentColor;stroke-width:1.4;opacity:.5}
+#about .ab-cv{height:auto;fill:none;stroke:var(--s-ln);stroke-width:1.4}
+#about .ab-beige{background:var(--s-bg2)}
+#about .ab-beige .ab-t{background:var(--c)}
+@keyframes abfl{0%,100%{transform:translateY(0) rotate(var(--rot,0deg))}50%{transform:translateY(-12px) rotate(calc(var(--rot,0deg) + 5deg))}}
+@media(max-width:860px){#about .ab-fl{opacity:.3;width:70px}}
+@media(prefers-reduced-motion:reduce){#about .ab-bf{animation:none;transform:rotate(var(--rot,0deg))}}
+body.sub nav{background:var(--bg)!important}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
+<style>
+/* Contact (cream / black / burgundy) */
+#contact.ct{background:var(--s-bg);color:var(--s-fg);text-align:left;padding:clamp(80px,11vw,150px) 0;font-family:"DM Sans","Helvetica Neue",Arial,sans-serif;overflow:hidden}
+#contact .ct-w{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,90px);align-items:center}
+#contact .ct-n{display:block;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--s-ac);margin-bottom:22px}
+#contact .ct-h{font:900 clamp(44px,7vw,104px)/1 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.02em;color:var(--s-fg)}
+#contact .ct-h em{display:block;font-style:italic;color:var(--s-ac)}
+#contact .ct-p{max-width:480px;margin:28px 0 0;color:var(--s-mut);font-size:clamp(16px,1.4vw,19px);line-height:1.75}
+#contact .ct-hand{display:inline-block;margin:38px 0 0;font:600 clamp(32px,4.2vw,54px)/1.1 Caveat,"Segoe Script","Bradley Hand",cursive;color:var(--s-ac);transform:rotate(-3deg);transform-origin:left;clip-path:inset(0 100% 0 0);transition:clip-path 1.6s .5s ease}
+#contact .ct-l.in .ct-hand{clip-path:inset(0 0 0 0)}
+#contact .ct-sq{display:block;width:min(240px,60%);height:auto;margin:2px 0 0 6px;fill:none;stroke:var(--s-ac);stroke-width:2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s 1.6s ease}
+#contact .ct-l.in .ct-sq{stroke-dashoffset:0}
+#contact .ct-r{display:flex;flex-direction:column;gap:18px}
+#contact .ct-env{width:min(330px,80%);height:auto;margin:0 auto 6px;animation:ctfl 7s ease-in-out infinite;filter:drop-shadow(0 24px 24px color-mix(in srgb,var(--s-fg) 13%,transparent))}
+#contact .ct-card{display:flex;align-items:center;gap:18px;padding:22px 24px;background:var(--s-card);border:1px solid var(--s-ln);border-radius:18px;text-decoration:none;color:var(--s-fg);transition:transform .4s,box-shadow .4s,border-color .4s,opacity .9s ease}
+#contact .ct-card:hover,#contact .ct-card:focus-within{transform:translateY(-5px);border-color:var(--s-ac);box-shadow:0 22px 40px -26px var(--s-ac)}
+#contact .ct-ic{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--s-ac);color:var(--s-bg);transition:transform .4s}
+#contact .ct-ic svg{width:24px;height:24px}
+#contact .ct-card:hover .ct-ic{transform:rotate(-8deg) scale(1.06)}
+#contact .ct-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+#contact .ct-tx small{font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--s-ac)}
+#contact .ct-v{font:italic 700 clamp(17px,1.9vw,23px)/1.25 "Playfair Display",Georgia,serif;color:var(--s-fg);text-decoration:none;overflow-wrap:anywhere;background:linear-gradient(var(--s-ac),var(--s-ac)) 0 100%/0 1.5px no-repeat;transition:background-size .4s,color .3s;align-self:flex-start}
+#contact .ct-v:hover,#contact .ct-ig:hover .ct-v{background-size:100% 1.5px;color:var(--s-ac)}
+#contact .ct-ok{min-height:1em;font:600 12px/1 "DM Sans",Arial,sans-serif;color:#5f7a45}
+#contact .ct-copy{flex:none;border:1px solid var(--s-fg);background:none;color:var(--s-fg);border-radius:99px;padding:10px 18px;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+#contact .ct-copy:hover,#contact .ct-copy.on{background:var(--s-ac);border-color:var(--s-ac);color:var(--s-on)}
+#contact .ct-ar{flex:none;font:400 26px/1 "Playfair Display",Georgia,serif;color:var(--s-ac);transition:transform .4s}
+#contact .ct-ig:hover .ct-ar{transform:translate(5px,-5px)}
+#contact .ct-d{position:absolute;z-index:0;pointer-events:none;color:var(--s-deco);fill:currentColor}
+#contact .ct-bf{width:clamp(40px,5vw,70px);height:auto;opacity:.9;animation:ctfl 7s ease-in-out infinite}
+#contact .ct-sp{height:auto;opacity:.55;animation:ctsp 4.5s ease-in-out infinite}
+#contact .ct-blob{position:absolute;z-index:0;border-radius:50%;pointer-events:none}
+#contact .ct-b1{width:clamp(220px,34vw,460px);aspect-ratio:1;right:-8%;top:-14%;background:color-mix(in srgb,var(--s-deco) 7%,transparent)}
+#contact .ct-b2{width:clamp(180px,26vw,360px);aspect-ratio:1;left:-8%;bottom:-16%;background:var(--s-bg3)}
+#contact .ctr{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+#contact .ctr.in{opacity:1;transform:none}
+#contact .ct-card.in{transition-delay:0s,0s,0s,var(--d,0s)}
+@keyframes ctfl{0%,100%{transform:translateY(0) rotate(var(--rot,0deg))}50%{transform:translateY(-10px) rotate(calc(var(--rot,0deg) + 4deg))}}
+@keyframes ctsp{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(.6) rotate(20deg)}}
+footer.ct-f{background:var(--s-bg);border-top:1px solid var(--s-ln);padding:34px 24px;text-align:center;color:var(--s-mut);font:400 13px/1.6 "DM Sans",Arial,sans-serif}
+footer.ct-f p{margin:0}
+footer.ct-f .ct-f2{margin-top:4px;font:italic 700 17px/1.4 "Playfair Display",Georgia,serif;color:var(--s-ac)}
+@media(max-width:900px){#contact .ct-w{grid-template-columns:1fr}#contact .ct-env{width:min(280px,70%)}#contact .ct-d[style*="left:5%"]{left:auto!important;right:8%!important;top:5%!important}#contact .ct-d[style*="left:46%"]{left:76%!important;top:3%!important}}
+@media(max-width:480px){#contact .ct-card{flex-wrap:wrap;padding:20px}#contact .ct-copy{margin-left:70px}}
+@media(prefers-reduced-motion:reduce){#contact .ctr{opacity:1;transform:none;transition:none}#contact .ct-hand{clip-path:none;transition:none}#contact .ct-sq{stroke-dashoffset:0;transition:none}#contact .ct-env,#contact .ct-bf,#contact .ct-sp{animation:none}}
+</style>
+<style>
+/* Colour Studio */
+#thb{position:fixed;right:18px;bottom:18px;z-index:95;display:flex;align-items:center;gap:8px;padding:12px 18px;border:0;border-radius:99px;background:#171717;color:#fff;font:700 12px/1 "DM Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;box-shadow:0 14px 30px -12px #000a}
+#thb svg{width:18px;height:18px}
+#thp{position:fixed;right:18px;bottom:76px;z-index:95;width:min(380px,calc(100vw - 20px));max-height:min(78vh,680px);overflow:auto;background:#fffdf8;color:#171717;border:1px solid #ddd5c4;border-radius:20px;padding:20px;box-shadow:0 30px 70px -20px #000b;font:400 14px/1.5 "DM Sans","Helvetica Neue",Arial,sans-serif;cursor:auto}
+#thp[hidden]{display:none}
+#thp *{box-sizing:border-box}
+#thp h3{font:900 24px/1.1 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.01em;margin:0 0 4px;color:#171717}
+#thp h4{margin:22px 0 10px;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#777}
+#thp p{margin:0;color:#666;font-size:13px}
+#thp .thx{position:absolute;top:14px;right:14px;border:1px solid #ddd5c4;background:none;border-radius:99px;padding:6px 12px;cursor:pointer;font:700 11px/1 inherit;color:#171717}
+#thp .thm{display:flex;gap:6px;margin-top:14px}
+#thp button{font-family:inherit;cursor:pointer}
+#thp .thm button,#thp .tha button{flex:1;border:1px solid #ddd5c4;background:#fff;color:#171717;border-radius:99px;padding:9px 10px;font-size:12px;font-weight:700}
+#thp [aria-pressed=true]{background:#171717!important;color:#fff!important;border-color:#171717!important}
+#thp .thg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#thp .tht{display:flex;flex-direction:column;gap:7px;align-items:flex-start;text-align:left;padding:10px;border:1px solid #ddd5c4;border-radius:14px;background:#fff;color:#171717;font-size:12px;font-weight:700;transition:transform .25s,border-color .25s}
+#thp .tht:hover{transform:translateY(-2px);border-color:#171717}
+#thp .tht i{display:flex;width:100%;height:20px;border-radius:7px;overflow:hidden;border:1px solid #0001}
+#thp .tht i b{flex:1}
+#thp .thr{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #eee6d4}
+#thp .thr span{flex:1;font-weight:700;font-size:13px}
+#thp input[type=color]{width:38px;height:30px;padding:0;border:1px solid #ddd5c4;border-radius:8px;background:none;cursor:pointer}
+#thp .thpal{border:1px solid #ddd5c4;background:#fff;border-radius:99px;padding:6px 12px;font-size:11px;font-weight:700;color:#171717}
+#thp .thtray{padding:8px 0 10px;border-top:1px dashed #ddd5c4}
+#thp .thtray b{display:block;margin:8px 0 5px;font-size:11px;color:#777}
+#thp .thtray div{display:flex;gap:6px;flex-wrap:wrap}
+#thp .thsw{width:28px;height:28px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #0003;padding:0;transition:transform .2s}
+#thp .thsw:hover{transform:scale(1.18)}
+#thp .tha{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+#thp :focus-visible,#thb:focus-visible{outline:2px solid #A83225;outline-offset:2px}
+@media(max-width:560px){#thp{right:10px;bottom:72px}#thb{right:10px;bottom:12px}}
+</style>
+<style>
+/* Contact as a separate page (opened by Contact Me / Contact) */
+body:not(.csub) #contact{display:none}
+body.csub>header,body.csub>section:not(#contact),body.csub>footer,body.csub>.gd{display:none!important}
+#contact.cp{background:var(--s-bg);color:var(--s-fg);padding:clamp(110px,14vw,170px) 0 40px;min-height:100vh;font-family:"DM Sans","Helvetica Neue",Arial,sans-serif;position:relative;overflow:hidden}
+#contact .cp-w{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 28px}
+#contact .cp-back{display:inline-block;margin-bottom:34px;font:700 12px/1 "DM Sans",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--s-ac)}
+#contact .cp-back:hover,#contact .cp-back:focus-visible{text-decoration:underline}
+#contact .cp-g{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,90px);align-items:start;border-top:1px solid var(--s-fg);padding-top:clamp(30px,4vw,56px)}
+#contact .cp-n{display:block;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--s-ac);margin-bottom:22px}
+#contact .cp-h{font:900 clamp(40px,6.2vw,92px)/1 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.02em;margin:0;color:var(--s-fg)}
+#contact .cp-h em{display:block;font-style:italic;color:var(--s-ac)}
+#contact .cp-p{max-width:500px;margin:26px 0 0;color:var(--s-mut);font-size:clamp(16px,1.4vw,19px);line-height:1.75}
+#contact .cp-list{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--s-ln)}
+#contact .cp-list li{display:flex;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--s-ln)}
+#contact .cp-ic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--s-ac);color:var(--s-bg);transition:transform .4s}
+#contact .cp-ic svg{width:21px;height:21px}#contact .cp-list li:hover .cp-ic{transform:rotate(-8deg) scale(1.06)}
+#contact .cp-t{flex:1;min-width:0}
+#contact .cp-t small{display:block;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--s-ac);margin-bottom:6px}
+#contact .cp-v{font:italic 700 clamp(18px,2vw,26px)/1.25 "Playfair Display",Georgia,serif;color:var(--s-fg);text-decoration:none;overflow-wrap:anywhere;background:linear-gradient(var(--s-ac),var(--s-ac)) 0 100%/0 1.5px no-repeat;transition:background-size .4s,color .3s}
+#contact .cp-v:hover,#contact .cp-v:focus-visible{background-size:100% 1.5px;color:var(--s-ac)}
+#contact .cp-ok{display:block;min-height:1em;margin-top:4px;font:600 12px/1 "DM Sans",Arial,sans-serif;color:#5f7a45}
+#contact .cp-ar{flex:none;font:400 26px/1 "Playfair Display",Georgia,serif;color:var(--s-ac);text-decoration:none;transition:transform .4s}#contact .cp-ar:hover{transform:translate(5px,-5px)}
+#contact .cp-copy{flex:none;border:1px solid var(--s-fg);background:none;color:var(--s-fg);border-radius:99px;padding:10px 18px;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+#contact .cp-copy:hover,#contact .cp-copy.on{background:var(--s-ac);border-color:var(--s-ac);color:var(--s-on)}
+#contact .cp-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#contact .cp-b{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;border:1px solid var(--s-fg);color:var(--s-fg);text-decoration:none;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;transition:background .3s,color .3s,border-color .3s,transform .3s}
+#contact .cp-b svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#contact .cp-b:hover,#contact .cp-b:focus-visible{background:var(--s-ac);border-color:var(--s-ac);color:var(--s-on);transform:translateY(-2px)}
+#contact .cp-b.wa{background:var(--s-ac);border-color:var(--s-ac);color:var(--s-on)}#contact .cp-b.wa:hover,#contact .cp-b.wa:focus-visible{background:var(--s-fg);border-color:var(--s-fg)}
+#contact .cp-fm{background:var(--s-card);border:1px solid var(--s-ln);border-radius:18px;padding:clamp(22px,3.2vw,38px)}
+#contact .cp-fh{font:900 clamp(24px,2.6vw,32px)/1.1 "Playfair Display",Georgia,serif;text-transform:none;margin:0 0 20px;color:var(--s-fg)}
+#contact form{display:grid;gap:16px}#contact .cp-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#contact label{display:grid;gap:6px;font:700 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--s-ac)}
+#contact input,#contact textarea{font:400 16px/1.5 "DM Sans",Arial,sans-serif;letter-spacing:0;text-transform:none;color:var(--s-fg);background:var(--s-bg);border:1px solid var(--s-ln);border-radius:12px;padding:14px 16px;width:100%;transition:border-color .3s,box-shadow .3s}
+#contact input:focus,#contact textarea:focus{outline:none;border-color:var(--s-ac);box-shadow:0 0 0 3px color-mix(in srgb,var(--s-ac) 22%,transparent)}
+#contact textarea{resize:vertical;min-height:130px}
+#contact .cp-fa{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#contact .cp-send{border:0;background:var(--s-ac);color:var(--s-on);border-radius:99px;padding:16px 34px;font:700 12px/1 "DM Sans",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:transform .3s,box-shadow .3s}
+#contact .cp-send:hover,#contact .cp-send:focus-visible{transform:translateY(-3px);box-shadow:0 18px 30px -18px var(--s-ac)}
+#contact .cp-st{font:600 13px/1.4 "DM Sans",Arial,sans-serif;color:var(--s-mut)}
+#contact .cp-hand{margin:30px 0 0;font:600 clamp(30px,4vw,50px)/1.1 Caveat,"Segoe Script","Bradley Hand",cursive;color:var(--s-ac);transform:rotate(-3deg);transform-origin:left}
+#contact .cp-ft{margin:64px 0 0;padding-top:20px;border-top:1px solid var(--s-ln);text-align:center;color:var(--s-mut);font-size:13px}
+body.csub #contact .cp-l>*,body.csub #contact .cp-fm,body.csub #contact .cp-hand{animation:cpin .8s cubic-bezier(.2,.7,.2,1) both}
+body.csub #contact .cp-h{animation-delay:.08s}body.csub #contact .cp-p{animation-delay:.16s}body.csub #contact .cp-list{animation-delay:.24s}body.csub #contact .cp-fm{animation-delay:.2s}body.csub #contact .cp-hand{animation-delay:.34s}
+@keyframes cpin{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:900px){#contact .cp-g{grid-template-columns:1fr}}
+@media(max-width:600px){#contact .cp-row{grid-template-columns:1fr}#contact .cp-list li{flex-wrap:wrap}#contact .cp-copy{margin-left:64px}}
+@media(prefers-reduced-motion:reduce){body.csub #contact .cp-l>*,body.csub #contact .cp-fm,body.csub #contact .cp-hand{animation:none}}
+</style>
+<style>
+/* bottom Contact Me button (homepage only) */
+.cb{position:relative;z-index:2;text-align:center;padding:70px 24px;background:var(--bg);border-top:1px solid var(--line)}
+body.sub>.cb,body.csub>.cb{display:none!important}
+</style>
+<style>
+/* About + Contact pages: static, no decorative motion */
+#about *,#about *::before,#about *::after,#contact *,#contact *::before,#contact *::after{animation:none!important}
+#about .ab-bf,#contact .ct-bf{transform:rotate(var(--rot,0deg))}
+#about .ar{opacity:1!important;transform:none!important;transition:none!important}
+#about .ab-line{width:96px!important;transition:none!important}
+#about .ab-t:hover,#about .ab-chips span:hover{transform:none!important}
+#about .ab-links a:hover{padding-left:0!important}
+#contact .cp-list li:hover .cp-ic,#contact .cp-ar:hover,#contact .cp-b:hover,#contact .cp-b:focus-visible,#contact .cp-send:hover,#contact .cp-send:focus-visible{transform:none!important}
+/* Contact closing message */
+#contact .cp-end{position:relative;margin-top:clamp(70px,9vw,120px);padding-top:clamp(40px,6vw,80px);border-top:1px solid var(--s-fg)}
+#contact .cp-q{position:absolute;left:-6px;top:10px;font:900 clamp(120px,16vw,220px)/1 "Playfair Display",Georgia,serif;color:var(--s-ac);opacity:.14;pointer-events:none;user-select:none}
+#contact .cp-eg{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,6vw,90px);align-items:end}
+#contact .cp-eh{font:900 clamp(34px,5.2vw,76px)/1.02 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.02em;margin:0;color:var(--s-fg)}
+#contact .cp-eh em{font-style:italic;color:var(--s-ac)}
+#contact .cp-eb{padding-left:clamp(0px,2.4vw,28px);border-left:1px solid var(--s-ln)}
+#contact .cp-eb p{margin:0 0 26px;color:var(--s-mut);font-size:clamp(16px,1.4vw,19px);line-height:1.75}
+#contact .cp-eb p.cp-sig{margin:0;color:var(--s-ac);font:600 clamp(30px,3.4vw,44px)/1.1 Caveat,"Segoe Script","Bradley Hand",cursive;transform:rotate(-2deg);transform-origin:left}
+#contact .cp-eb p.cp-sig:before{content:"";display:block;width:64px;height:2px;background:var(--s-ac);margin-bottom:14px}
+#contact .cp-star{position:absolute;width:18px;height:18px;fill:var(--s-ac);opacity:.7}
+@media(max-width:900px){#contact .cp-eg{grid-template-columns:1fr}#contact .cp-eb{border-left:0;padding-left:0}}
+</style>
+<style>
+/* Contact Us: homepage section + contact page additions (static, no animation) */
+.hc{position:relative;z-index:2;background:var(--bg);color:var(--tx);border-top:1px solid var(--line);padding:clamp(70px,10vw,130px) clamp(20px,5vw,60px);text-align:center}
+.hc-s{color:var(--mut);margin:14px auto 0;max-width:34em;font-size:clamp(16px,1.5vw,19px)}
+.hc-g{display:grid;grid-template-columns:repeat(3,1fr);max-width:1000px;margin:clamp(40px,6vw,70px) auto 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hc-c{padding:38px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;border-right:1px solid var(--line)}.hc-c:last-child{border-right:0}
+.hc-c svg{width:28px;height:28px;fill:none;stroke:var(--ac);stroke-width:1.5}
+.hc-c small{letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:var(--mut)}
+.hc-c a{color:var(--tx);text-decoration:none;font-size:clamp(16px,1.8vw,22px);overflow-wrap:anywhere}.hc-c a:hover,.hc-c a:focus-visible{color:var(--ac)}
+.hc .btn{margin-top:46px}
+body.sub>.hc,body.csub>.hc{display:none!important}
+@media(max-width:700px){.hc-g{grid-template-columns:1fr}.hc-c{border-right:0;border-bottom:1px solid var(--line)}.hc-c:last-child{border-bottom:0}}
+#contact .cp-sh{margin:22px 0 0;font:italic 700 clamp(20px,2.5vw,34px)/1.2 "Playfair Display",Georgia,serif;color:var(--s-fg)}#contact .cp-sh em{color:var(--s-ac)}
+#contact .cp-big{margin:clamp(60px,9vw,120px) 0 0;padding-top:clamp(30px,4vw,56px);border-top:1px solid var(--s-fg)}
+#contact .cp-bh{font:900 clamp(44px,10.5vw,168px)/.95 "Playfair Display",Georgia,serif;text-transform:none;letter-spacing:-.03em;color:var(--s-fg);margin:0}
+#contact .cp-bh em{font-style:italic;color:var(--s-ac)}
+#contact .cp-big .cp-hand{margin-top:26px}
+#contact .cp-ft p{margin:0}#contact .cp-ft2{margin-top:4px;font:italic 700 17px/1.4 "Playfair Display",Georgia,serif;color:var(--s-ac)}
+#contact .cp-st[data-k=ok]{color:var(--s-fg);font-weight:700}#contact .cp-st[data-k=err]{color:var(--s-ac);font-weight:700}
+#contact [aria-invalid=true]{border-color:var(--s-ac)}
+</style>
+<style>
+/* Toolkit: clickable tools + separate tool pages */
+a.tool{display:block;color:inherit;text-decoration:none}a.tool:focus-visible{outline:2px solid var(--c);outline-offset:4px}
+#toolpage{display:none}body.tsub #toolpage{display:block;background:var(--bg);color:var(--tx);min-height:100vh;padding:clamp(110px,14vw,160px) clamp(20px,5vw,60px) 50px}
+body.tsub>header,body.tsub>section:not(#toolpage),body.tsub>footer,body.tsub>.gd,body.tsub>.hc,body.tsub>.cb{display:none!important}
+body.tsub nav{background:var(--bg)!important}
+#toolpage .tp-w{max-width:1000px;margin:0 auto}
+#toolpage .tp-back{display:inline-block;margin-bottom:36px;font:600 12px/1 monospace;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--c)}
+#toolpage .tp-back:hover,#toolpage .tp-back:focus-visible{text-decoration:underline}
+#toolpage .tp-head{display:flex;gap:clamp(18px,3vw,36px);align-items:center;flex-wrap:wrap}
+#toolpage .tp-ic{display:grid;place-items:center;width:clamp(84px,12vw,130px);height:clamp(84px,12vw,130px);border-radius:26px;background:var(--c);color:#0c0c0e;font:normal 400 clamp(40px,6vw,64px) Impact,Arial,sans-serif}
+#toolpage .tp-eye{display:block;font:600 11px/1 monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--c);margin-bottom:12px}
+#toolpage .tp-h{font:700 clamp(38px,7vw,88px)/1 Impact,Arial,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:0}
+#toolpage .tp-tag{margin:10px 0 0;color:var(--mut);font-size:clamp(16px,1.6vw,20px)}
+#toolpage .tp-d{max-width:40em;margin:clamp(28px,4vw,44px) 0 0;font-size:clamp(17px,1.6vw,21px);line-height:1.7}
+#toolpage .tp-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line);padding-top:clamp(28px,4vw,44px)}
+#toolpage h2{font:600 12px/1 monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--c);margin:0 0 18px}
+#toolpage ul{list-style:none;margin:0;padding:0}#toolpage li{padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(16px,1.5vw,19px)}
+#toolpage .tp-ph{border:1px dashed var(--line);border-radius:16px;padding:26px;color:var(--mut)}#toolpage .tp-ph h2{color:var(--mut)}
+#toolpage .tp-ph p{margin:0;line-height:1.6}
+#toolpage .tp-link{display:inline-block;margin-top:34px;padding:14px 26px;border:1px solid var(--c);border-radius:99px;color:var(--tx);text-decoration:none;font:600 12px/1 monospace;letter-spacing:.14em;text-transform:uppercase}
+#toolpage .tp-link:hover,#toolpage .tp-link:focus-visible{background:var(--c);color:#0c0c0e}
+#toolpage .tp-more{display:flex;gap:10px;flex-wrap:wrap;margin-top:clamp(40px,6vw,72px);padding-top:26px;border-top:1px solid var(--line)}
+#toolpage .tp-more a{display:inline-flex;align-items:center;gap:10px;padding:8px 18px 8px 8px;border:1px solid var(--line);border-radius:99px;color:var(--tx);text-decoration:none;font-size:14px}
+#toolpage .tp-more i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#0c0c0e;font:normal 400 15px Impact,Arial,sans-serif}
+#toolpage .tp-more a:hover,#toolpage .tp-more a:focus-visible{border-color:var(--c)}
+#toolpage .tp-ft{margin:48px 0 0;text-align:center;color:var(--mut);font-size:13px}
+#toolpage .tp-g.one{grid-template-columns:1fr}
+#toolpage .tp-works{margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line);padding-top:clamp(28px,4vw,44px)}
+#toolpage .tp-wg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(18px,2.5vw,30px)}
+#toolpage .tp-wc{margin:0}
+#toolpage .tp-pic{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#17171a;background:color-mix(in srgb,var(--c) 20%,#111);display:grid;place-items:center;color:var(--c);transition:transform .4s}
+#toolpage .tp-wc:hover .tp-pic{transform:translateY(-6px)}
+#toolpage .tp-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#toolpage .tp-pic b{font:normal 400 clamp(60px,9vw,110px) Impact,Arial,sans-serif;opacity:.9}
+#toolpage .tp-pic small{position:absolute;left:14px;bottom:12px;font:600 10px monospace;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+#toolpage .tp-wc h3{font:700 clamp(20px,2vw,26px)/1.2 "Playfair Display",Georgia,serif;margin:16px 0 6px}
+#toolpage .tp-wc p{margin:0;color:var(--mut);line-height:1.6}
+@media(max-width:760px){#toolpage .tp-g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="loader" aria-live="polite"><b id="pct">0</b><div id="bar"><i></i></div></div>
+<div id="cur"></div>
+<nav>
+ <a class="logo" href="#hero" id="navLogo">KT</a>
+ <button id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+ <ul id="menu"><li><a href="#about">About</a></li><li><a href="#g-wall">Wall</a></li><li><a href="#g-work">Graphic</a></li><li><a href="#tools">Tools</a></li><li><a href="#contact">Contact Us</a></li></ul>
+</nav>
+
+<header id="hero">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <h1 aria-label="Krishna Thummar"><span><i id="n1">Krishna</i></span><span><i class="o" id="n2">Thummar</i></span></h1>
+  <p class="role" id="heroRole">Graphic Designer &amp; Motion Graphics Designer</p>
+  <p class="intro" id="heroIntro">I turn ideas into visuals that are bold, clear and memorable — from still layouts to moving stories.</p>
+  <div class="btns"><a class="btn p mag" href="#g-work">Explore My Work</a><a class="btn mag" href="#contact">Contact Me</a></div>
+ </div>
+ <div class="marq" aria-hidden="true"><div id="mq"></div></div>
+</header>
+
+<div class="gd gh"><section id="g-intro"><div class="g-wrap">
+ <div>
+  <h1>A Creative <em>Mind.</em></h1>
+  <p class="g-tag">Learning, Creating &amp; Growing Through Design.</p>
+  <p class="g-lead">I’m Krishna Thummar, an aspiring creative designer passionate about turning ideas into meaningful visual experiences. I have learned Graphic Design and I’m now exploring the exciting world of Motion Graphics to expand my creative skills.</p>
+  <div class="g-hbtns"><a class="g-hb g-hp" href="#about">Get to know me ↗</a></div>
+ </div>
+ <div class="g-hv" aria-hidden="true">
+  <div class="g-tile"><div class="g-art g-v2" style="--b:var(--a4);--f:var(--t4)"><b>P</b><i></i><small>Poster 01</small></div></div>
+  <div class="g-tile"><div class="g-art g-v0" style="--b:var(--a2);--f:var(--t2)"><b>P</b><i></i><small>Poster 11</small></div></div>
+ </div>
+</div></section></div>
+
+<section id="about" class="ab">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="ab-bf" viewBox="0 0 100 80"><path d="M50 40C38 8 6 4 8 28c2 14 24 18 42 12zM50 40C62 8 94 4 92 28c-2 14-24 18-42 12zM50 42C36 50 20 70 32 74c10 2 18-14 18-32zM50 42c14 8 30 28 18 32-10 2-18-14-18-32z"/><path d="M50 28v36M50 30q-4-10-10-14M50 30q4-10 10-14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ab-fl" viewBox="0 0 120 220"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M60 220C56 170 74 130 60 62"/><path d="M60 170C40 160 26 142 24 124 42 128 56 144 60 170zM60 140c20-8 34-24 36-42-18 4-32 18-36 42zM60 100C46 94 36 82 34 68c14 4 24 14 26 32z"/><g transform="translate(60 40)"><ellipse rx="9" ry="22" cy="-16"/><ellipse rx="9" ry="22" cy="-16" transform="rotate(72)"/><ellipse rx="9" ry="22" cy="-16" transform="rotate(144)"/><ellipse rx="9" ry="22" cy="-16" transform="rotate(216)"/><ellipse rx="9" ry="22" cy="-16" transform="rotate(288)"/><circle r="5"/></g></g></symbol>
+</defs></svg>
+
+<div class="ab-w"><a class="abback" href="#hero">← Back home</a></div>
+<div class="ab-w ab-hero">
+ <svg class="ab-deco ab-cv" viewBox="0 0 600 200" style="left:-40px;bottom:0;width:62%" aria-hidden="true"><path d="M0 160C120 40 240 220 360 110S540 40 600 90"/></svg><svg class="ab-deco ab-bf " viewBox="0 0 100 80" style="right:3%;top:6px;--rot:12deg" aria-hidden="true"><use href="#ab-bf"/></svg><svg class="ab-deco ab-bf " viewBox="0 0 100 80" style="left:50%;top:18%;width:34px;--rot:-18deg;animation-delay:-3s" aria-hidden="true"><use href="#ab-bf"/></svg><svg class="ab-deco ab-fl" viewBox="0 0 120 220" style="right:6%;bottom:-34px;transform:rotate(-8deg)" aria-hidden="true"><use href="#ab-fl"/></svg>
+ <div class="ar"><span class="ab-n">About Me</span><h1 class="ab-h">Hello, I’m<br><em>Krishna.</em></h1><span class="ab-line"></span>
+  <p class="ab-lead">I’m Krishna Thummar, a graphic designer from India with a deep love for turning ideas into clear, meaningful visual experiences. For me, design is about thoughtful details — typography, colour and composition working together to say something that matters.</p></div>
+ <dl class="ab-card ar" style="--d:.15s"><div><dt>Name</dt><dd>Krishna Thummar</dd></div><div><dt>Profession</dt><dd>Graphic Designer</dd></div><div><dt>Location</dt><dd>India</dd></div></dl>
+</div>
+<div class="ab-s"><div class="ab-w ab-two">
+ <div class="ar"><span class="ab-n">Education</span><h2 class="ab-h">Always <em>learning.</em></h2></div>
+ <div class="ab-edu ar" style="--d:.15s"><b class="ab-big">BCA</b><p>Bachelor of Computer Applications (BCA)</p><p>Currently pursuing Semester 1</p><p>Online Learning</p></div>
+</div></div>
+<div class="ab-s ab-beige"><div class="ab-w">
+ <div class="ar"><span class="ab-n">Software &amp; Tools</span><h2 class="ab-h">My creative <em>toolkit.</em></h2></div>
+ <div class="ab-tools" id="ab-toolkit">
+  <a class="ab-t ar" href="#tool-photoshop" aria-label="Open Adobe Photoshop page"><b>Ps</b><span>Adobe Photoshop</span></a>
+  <a class="ab-t ar" style="--d:.08s" href="#tool-illustrator" aria-label="Open Adobe Illustrator page"><b>Ai</b><span>Adobe Illustrator</span></a>
+  <a class="ab-t ar" style="--d:.16s" href="#tool-coreldraw" aria-label="Open CorelDRAW page"><b>Cd</b><span>CorelDRAW</span></a>
+  <a class="ab-t ar" style="--d:.24s" href="#tool-canva" aria-label="Open Canva page"><b>Ca</b><span>Canva</span></a>
+  <a class="ab-t ar" style="--d:.32s" href="#tool-ai-tools" aria-label="Open AI-Powered Creative Tools page"><b>✦</b><span>AI-Powered Creative Tools</span></a>
+ </div>
+</div></div>
+<div class="ab-s"><div class="ab-w ab-two">
+ <div class="ar"><span class="ab-n">Creative Interests</span><h2 class="ab-h">What <em>inspires</em> me.</h2></div>
+ <div class="ab-chips ar" style="--d:.15s"><span>Typography</span><span>Poster design</span><span>Branding</span><span>Visual identity</span><span>Editorial layouts</span><span>Colour composition</span></div>
+</div></div>
+<div class="ab-s ab-dark"><div class="ab-w ar"><svg class="ab-deco ab-fl" viewBox="0 0 120 220" style="right:2%;bottom:-24px;color:var(--c);opacity:.18" aria-hidden="true"><use href="#ab-fl"/></svg><span class="ab-n">Design Philosophy</span>
+ <blockquote class="ab-q" style="margin:0">I believe great design combines creativity, clarity and purpose. Every detail should communicate something meaningful.”</blockquote></div></div>
+<div class="ab-s ab-end"><div class="ab-w ar"><svg class="ab-deco ab-bf " viewBox="0 0 100 80" style="left:20%;top:9%;width:40px;--rot:-14deg" aria-hidden="true"><use href="#ab-bf"/></svg><svg class="ab-deco ab-bf " viewBox="0 0 100 80" style="right:18%;bottom:9%;width:52px;--rot:16deg;animation-delay:-2s" aria-hidden="true"><use href="#ab-bf"/></svg><svg class="ab-deco ab-fl" viewBox="0 0 120 220" style="left:2%;bottom:-24px" aria-hidden="true"><use href="#ab-fl"/></svg><svg class="ab-deco ab-fl" viewBox="0 0 120 220" style="right:2%;bottom:-24px;transform:scaleX(-1)" aria-hidden="true"><use href="#ab-fl"/></svg><h2 class="ab-h">Curious by nature.<em>Creative by passion.</em></h2></div></div>
+</section>
+
+<div class="gd"><section id="g-wall"><div class="g-wrap"><span class="g-eye">01 — Exhibition</span><h2>The Creative Wall</h2></div>
+ <div class="g-row g-r1" id="g-r1"></div><div class="g-row g-r2" id="g-r2"></div>
+</section></div>
+
+
+
+<div class="gd"><section id="g-work"><div class="g-wrap">
+ <span class="g-eye">02 — Graphic Design</span><h2>Graphic Design</h2>
+ <div class="g-tabs" id="g-tabs" role="group" aria-label="Filter by category"></div>
+ <div id="g-wk"></div>
+</div></section>
+<div id="g-modal" role="dialog" aria-modal="true" aria-label="Project preview"><div class="g-mb" id="g-mb"></div></div></div>
+
+<section id="tools"><div class="wrap">
+ <span class="eyebrow">03 — Software &amp; Tools</span><h2>My Toolkit</h2>
+ <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="contact" class="ct cp" aria-label="Contact">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="ct-bf" viewBox="0 0 100 80"><path d="M50 40C38 8 6 4 8 28c2 14 24 18 42 12zM50 40C62 8 94 4 92 28c-2 14-24 18-42 12zM50 42C36 50 20 70 32 74c10 2 18-14 18-32zM50 42c14 8 30 28 18 32-10 2-18-14-18-32z"/><path d="M50 28v36M50 30q-4-10-10-14M50 30q4-10 10-14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ct-sp" viewBox="0 0 100 100"><path d="M50 0C54 36 64 46 100 50 64 54 54 64 50 100 46 64 36 54 0 50 36 46 46 36 50 0z"/></symbol>
+</defs></svg>
+<i class="ct-blob ct-b1" aria-hidden="true"></i><i class="ct-blob ct-b2" aria-hidden="true"></i>
+
+<div class="cp-w">
+ <a class="cp-back" href="#hero">← Back home</a>
+ <div class="cp-g">
+  <div class="cp-l">
+   <span class="cp-n">Contact</span>
+   <h1 class="cp-h">Get in <em>Touch</em></h1>
+   <p class="cp-sh">Curious by nature. <em>Creative by passion.</em></p>
+   <p class="cp-p">Have a project, a creative idea, or just want to say hello? I’d love to hear from you. Let’s connect and create something meaningful together.</p>
+   <ul class="cp-list">
+    <li><span class="cp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></span><div class="cp-t"><small>Phone</small><a class="cp-v" href="tel:+917862965044">+91 78629 65044</a></div></li>
+    <li><span class="cp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1121 11.5z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.3-1.2-1.8-1-.8.7c-.8-.4-1.5-1.1-1.9-1.9l.7-.8-1-1.8z"/></svg></span><div class="cp-t"><small>WhatsApp</small><a class="cp-v" href="https://wa.me/917862965044" target="_blank" rel="noopener noreferrer">+91 78629 65044</a></div><a class="cp-ar" href="https://wa.me/917862965044" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat">↗</a></li>
+    <li><span class="cp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span><div class="cp-t"><small>Email</small><a class="cp-v" href="mailto:krishna475378@gmail.com">krishna475378@gmail.com</a><span class="cp-ok" role="status" aria-live="polite"></span></div><button class="cp-copy" type="button" aria-label="Copy email address">Copy</button></li>
+    <li><span class="cp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></span><div class="cp-t"><small>Instagram</small><a class="cp-v" href="https://instagram.com/kishu_0789" target="_blank" rel="noopener noreferrer">@kishu_0789</a></div><a class="cp-ar" href="https://instagram.com/kishu_0789" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram">↗</a></li>
+   </ul>
+  </div>
+  <div class="cp-r">
+   <div class="cp-fm"><h2 class="cp-fh">Send me a message</h2>
+    <form id="cp-form" novalidate><input name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><div class="cp-row"><label>First Name<input name="fn" autocomplete="given-name" required></label><label>Last Name<input name="ln" autocomplete="family-name" required></label></div>
+    <label>Email<input type="email" name="em" autocomplete="email" required></label>
+    <label>Subject<input name="sb" required></label>
+    <label>Message<textarea name="ms" rows="5" required></textarea></label>
+    <div class="cp-fa"><button class="cp-send" type="submit">Send Message</button><span class="cp-st" role="status" aria-live="polite"></span></div></form></div>
+  </div>
+ </div>
+<div class="cp-big"><h2 class="cp-bh">LET’S <em>CREATE</em> SOMETHING <em>GREAT.</em></h2><p class="cp-hand">Your next idea starts here.</p></div>
+<div class="cp-end"><span class="cp-q" aria-hidden="true">“</span>
+  
+  <div class="cp-eg"><h2 class="cp-eh">Every great idea starts with a <em>conversation.</em></h2>
+   <div class="cp-eb"><p>Have something in mind? I’d love to hear about it. Let’s make something meaningful together.</p><p class="cp-sig">— Krishna Thummar</p></div></div></div>
+ <div class="cp-ft"><p>© 2026 Krishna Thummar. All rights reserved.</p><p class="cp-ft2">Designed with creativity &amp; passion.</p></div>
+</div>
+</section>
+<section class="hc" aria-labelledby="hcH"><h2 id="hcH">Contact Us</h2><p class="hc-s">Have a project in mind? Let’s connect.</p><div class="hc-g"><div class="hc-c"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.34 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.36 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg><small>Phone</small><a href="tel:+917862965044">+91 78629 65044</a></div><div class="hc-c"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><small>Email</small><a href="mailto:krishna475378@gmail.com">krishna475378@gmail.com</a></div><div class="hc-c"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg><small>Instagram</small><a href="https://instagram.com/kishu_0789" target="_blank" rel="noopener noreferrer">@kishu_0789</a></div></div><a class="btn p mag" href="#contact">Contact Us</a></section>
+<section id="toolpage" aria-live="polite"></section>
+<footer class="ct-f"><p>© 2026 Krishna Thummar. All rights reserved.</p><p class="ct-f2">Designed with creativity &amp; passion.</p></footer>
+
+<div id="modal" role="dialog" aria-modal="true" aria-label="Project details"><div class="mbox" id="mbox"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+/* ============ EDIT YOUR CONTENT HERE ============ */
+const CONFIG={
+ name:"Krishna Thummar",
+ email:"krishna475378@gmail.com",                       // your email
+ social:[["Instagram","https://instagram.com/kishu_0789"],["Behance","https://behance.net/your-profile"],["LinkedIn","https://linkedin.com/in/your-profile"]]
+};
+/* Projects: add "image" (path or URL) or "video" to show your own work; "desc" is the detail text */
+const PROJECTS=["Adobe Photoshop","Adobe Illustrator","CorelDRAW","Canva","AI Tools"].flatMap(g=>[1,2,3].map(n=>({group:g,title:g.replace("Adobe ","")+" Work 0"+n})));
+const TOOLS=[["Adobe Photoshop","Ps","#31a8ff"],["CorelDRAW","Cd","#6fbe44"],["Adobe Illustrator","Ai","#ff9a00"],["Canva","Ca","#00c4cc"],["AI Tools","✦","#c8a8ff"]];
+/* ================================================ */
+const $=s=>document.querySelector(s),GR=["Adobe Photoshop","Adobe Illustrator","CorelDRAW","Canva","AI Tools"];
+const hues=[12,75,200,285,150,340];
+function shape(i,h){const c=`hsl(${h} 90% 62%)`,s=i%4;
+ const p=[`<circle cx="100" cy="100" r="62" fill="none" stroke="${c}" stroke-width="10"/><circle cx="100" cy="100" r="22" fill="${c}"/>`,
+ `<rect x="40" y="40" width="120" height="120" rx="14" fill="none" stroke="${c}" stroke-width="10" transform="rotate(14 100 100)"/><rect x="70" y="70" width="60" height="60" fill="${c}" transform="rotate(14 100 100)"/>`,
+ `<path d="M100 28 172 154H28Z" fill="none" stroke="${c}" stroke-width="10" stroke-linejoin="round"/><circle cx="100" cy="116" r="16" fill="${c}"/>`,
+ `<path d="M30 130c30-90 50 50 70-20s50 20 70-30" fill="none" stroke="${c}" stroke-width="12" stroke-linecap="round"/>`][s];
+ return `<svg viewBox="0 0 200 200" style="--g:${c}" aria-hidden="true">${p}</svg>`}
+function media(p,i){const h=hues[i%6];
+ let inner=p.video?`<video src="${p.video}" muted loop playsinline autoplay></video>`:p.image?`<img src="${p.image}" alt="${p.title}" loading="lazy">`:shape(i,h);
+ return `<div class="ph" style="background:radial-gradient(circle at 30% 20%,hsl(${h} 40% 16%),#0e0e11 70%)">${inner}</div>`}
+let cur="All";
+function renderTabs(){const t=$("#tabs");if(!t)return;if(GR.length<2){t.style.display="none";return}t.innerHTML=["All",...GR].map(g=>`<button class="tab" aria-pressed="${g===cur}" data-g="${g}">${g}</button>`).join("");
+ t.querySelectorAll("button").forEach(b=>b.onclick=()=>{cur=b.dataset.g;renderTabs();renderCards(true)})}
+function renderCards(anim){const el=$("#cards");if(!el)return;
+ const list=PROJECTS.map((p,i)=>({...p,i})).filter(p=>cur==="All"||p.group===cur);
+ el.innerHTML=list.map((p,n)=>`<button class="card" data-i="${p.i}">${media(p,p.i)}<span class="num">${String(n+1).padStart(2,"0")}</span><div class="cap"><small>${p.group}</small><h3>${p.title}</h3></div></button>`).join("");
+ el.querySelectorAll(".card").forEach(c=>{c.onclick=()=>openProj(+c.dataset.i);
+  c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`translateY(-6px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`};
+  c.onmouseleave=()=>c.style.transform=""});
+ if(anim&&window.gsap)gsap.from(".card",{opacity:0,y:40,stagger:.05,duration:.6,ease:"power3.out"});
+ hoverBind()}
+let last;
+function openProj(i){const p=PROJECTS[i];last=document.activeElement;
+ $("#mbox").innerHTML=`${media(p,i)}<div class="info"><button class="x" id="cl">Close ✕</button><span class="eyebrow" style="margin-top:6px">${p.group}</span><h3>${p.title}</h3><p>${p.desc||"Add a short description of this project here: the brief, your idea, and the result."}</p><div class="tip">Placeholder — set <b>image</b> or <b>video</b> and <b>desc</b> for this project in the PROJECTS list.</div></div>`;
+ $("#modal").classList.add("on");document.body.style.overflow="hidden";$("#cl").focus();$("#cl").onclick=closeM;
+ if(window.gsap)gsap.from("#mbox",{y:40,opacity:0,duration:.45,ease:"power3.out"})}
+function closeM(){$("#modal").classList.remove("on");document.body.style.overflow="";last&&last.focus()}
+$("#modal").onclick=e=>{if(e.target.id==="modal")closeM()};
+addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+/* static content */
+document.title=CONFIG.name+" — Graphic & Motion Graphics Designer";
+const [f,...rest]=CONFIG.name.split(" ");$("#n1").textContent=f;$("#n2").textContent=rest.join(" ")||"";$("#navLogo").textContent=CONFIG.name.split(" ").map(w=>w[0]).join("");
+$("#mq").innerHTML=("GRAPHIC DESIGN ✦ MOTION GRAPHICS ✦ 3D ✦ TYPOGRAPHY ✦ BRANDING ✦ ").repeat(8);
+const toolSlug=n=>n.toLowerCase().replace(/^adobe /,"").replace(/[^a-z0-9]+/g,"-").replace(/-$/,"");
+$("#tl").innerHTML=TOOLS.map(t=>`<a class="tool rv" style="--c:${t[2]}" href="#tool-${toolSlug(t[0])}" aria-label="Open ${t[0]} page"><i aria-hidden="true">${t[1]}</i><span>${t[0]}</span></a>`).join("");
+$("#burger").onclick=()=>{const m=$("#menu"),o=m.classList.toggle("on");$("#burger").setAttribute("aria-expanded",o)};
+$("#menu").onclick=()=>{$("#menu").classList.remove("on")};
+renderTabs();renderCards(false);
+/* cursor + magnetic */
+const cur$=$("#cur");let mx=0,my=0,cx=0,cy=0;
+addEventListener("mousemove",e=>{mx=e.clientX;my=e.clientY});
+(function loop(){cx+=(mx-cx)*.2;cy+=(my-cy)*.2;cur$.style.left=cx+"px";cur$.style.top=cy+"px";requestAnimationFrame(loop)})();
+function hoverBind(){document.querySelectorAll("a,button,.card").forEach(el=>{el.onmouseenter=()=>cur$.classList.add("h");el.onmouseleave=()=>cur$.classList.remove("h")})}
+hoverBind();
+document.querySelectorAll(".mag").forEach(b=>{
+ b.addEventListener("mousemove",e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.3,y:(e.clientY-r.top-r.height/2)*.4,duration:.3})});
+ b.addEventListener("mouseleave",()=>gsap.to(b,{x:0,y:0,duration:.6,ease:"elastic.out(1,.4)"}))});
+/* three.js hero */
+const cv=$("#gl"),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);C.position.z=9;
+S.add(new THREE.AmbientLight(0xffffff,.5));const dl=new THREE.DirectionalLight(0xffffff,1.1);dl.position.set(4,5,6);S.add(dl);
+const pl=new THREE.PointLight(0xff5a36,1.6,30);pl.position.set(-5,-2,4);S.add(pl);
+const mk=(g,col,wire)=>new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,metalness:.6,roughness:.25,wireframe:!!wire}));
+const objs=[mk(new THREE.TorusKnotGeometry(1.1,.34,128,20),0xff5a36),mk(new THREE.IcosahedronGeometry(1,1),0xf3f1ec,true),mk(new THREE.OctahedronGeometry(.7),0xc8ff3d),mk(new THREE.TorusGeometry(.8,.16,16,48),0xf3f1ec),mk(new THREE.BoxGeometry(.8,.8,.8),0x888888,true)];
+const pos=[[3.4,.4,0],[-4.6,2,-2],[-3.4,-2.2,0],[5.2,-2.4,-1],[1,3.2,-3]];
+objs.forEach((o,i)=>{o.position.set(...pos[i]);o.userData={s:.3+i*.1,p:i*2,b:pos[i][1]};S.add(o)});
+let mxn=0,myn=0;addEventListener("mousemove",e=>{mxn=e.clientX/innerWidth-.5;myn=e.clientY/innerHeight-.5});
+function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();
+ const m=w<700;objs.forEach((o,i)=>{o.scale.setScalar(m?.6:1)});}
+addEventListener("resize",size);size();
+const clk=new THREE.Clock();let sc=0;addEventListener("scroll",()=>sc=scrollY);
+(function draw(){const t=clk.getElapsedTime();
+ objs.forEach(o=>{o.rotation.x=t*o.userData.s;o.rotation.y=t*o.userData.s*1.3;o.position.y=o.userData.b+Math.sin(t+o.userData.p)*.35-sc*.002});
+ C.position.x+=(mxn*1.5-C.position.x)*.05;C.position.y+=(-myn*1-C.position.y)*.05;C.lookAt(0,0,0);
+ if(scrollY<innerHeight*1.2)R.render(S,C);requestAnimationFrame(draw)})();
+/* loader + entrance */
+gsap.registerPlugin(ScrollTrigger);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let v={n:0};
+gsap.to(v,{n:100,duration:reduce?.1:1.6,ease:"power2.inOut",onUpdate(){$("#pct").textContent=Math.round(v.n);$("#bar i").style.width=v.n+"%"},onComplete(){
+ gsap.to("#loader",{yPercent:-100,duration:.8,ease:"power4.inOut",onComplete:()=>$("#loader").remove()});
+ gsap.to("#hero h1 span i",{y:0,duration:1.1,stagger:.15,ease:"power4.out",delay:.4});
+ gsap.from(["#heroRole","#heroIntro",".btns"],{opacity:0,y:24,stagger:.15,duration:.8,delay:.9});
+ gsap.from("nav",{opacity:0,y:-20,duration:.8,delay:.9});}});
+/* scroll reveals, parallax */
+document.querySelectorAll(".rv").forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 88%"}}));
+gsap.to("#hero h1",{yPercent:-18,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom top",scrub:true}});
+gsap.to("#mq",{xPercent:-8,ease:"none",scrollTrigger:{trigger:"#g-work",start:"top bottom",end:"bottom top",scrub:true}});
+</script>
+<script>
+(function(){
+
+/* ========== EDIT YOUR CONTENT HERE ========== */
+const CONFIG={name:"Krishna Thummar",email:"krishna475378@gmail.com",
+ social:[["Instagram","https://instagram.com/kishu_0789"],["Behance","https://behance.net/your-profile"],["LinkedIn","https://linkedin.com/in/your-profile"]]};
+/* Add image:"path/to/file.jpg" and desc:"..." to any project below to replace its placeholder */
+const CATS=[["logo","Logo Design",["Logo concepts","Wordmarks","Symbol designs","Brand marks"],"sq"],
+["brand","Branding & Identity",["Brand identity","Business cards","Brand guidelines","Packaging"],"wide"],
+["poster","Poster Design",["Promotional posters","Editorial posters","Creative typography posters","Event posters"],"port"],
+["brochure","Brochures & Catalogues",["Restaurant brochures","Tri-fold brochures","Product catalogues","Service catalogues"],"land"],
+["type","Typography",["Experimental typography","Typographic compositions","Editorial layouts"],"mix"],
+["cert","Certificates & Print Design",["Academic certificates","Creative certificates","Invitation cards","Other print materials"],"land"]];
+const WALL1=["Poster 01","Poster 02","Poster 03","Poster 04","Poster 05","Poster 06","Poster 07","Poster 08"];
+const WALL2=["Poster 09","Poster 10","Poster 11","Poster 12","Poster 13","Poster 14","Poster 15","Poster 16"];
+const TOOLS=[["Adobe Photoshop","Ps","#31a8ff"],["CorelDRAW","Cd","#6fbe44"],["Adobe Illustrator","Ai","#ff9a00"],["Canva","Ca","#00c4cc"],["AI Tools","✦","#c8a8ff"]];
+/* ============================================ */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const st={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const P=[];CATS.forEach(c=>c[2].forEach(t=>P.push({cat:c[0],group:c[1],title:t})));
+const W1=WALL1.map(t=>{P.push({cat:"wall",group:"The Creative Wall",title:t});return P.length-1}),W2=WALL2.map(t=>{P.push({cat:"wall",group:"The Creative Wall",title:t});return P.length-1});
+P.forEach((p,i)=>p.i=i);
+function art(i,t){const k=i%4+1;return `<div class="g-art g-v${(i*3+1)%4}" style="--b:var(--a${k});--f:var(--t${k})"><b>${t.trim()[0]}</b><i></i><small>${t}</small></div>`}
+const media=p=>p.image?`<img src="${p.image}" alt="${p.title}" loading="lazy">`:art(p.i,p.title);
+/* content */
+const wallRow=(el,ids)=>{const one=ids.map(i=>`<button class="g-tile g-pst" data-i="${i}" data-cur="View" aria-label="Open ${P[i].title}">${media(P[i])}</button>`).join("");
+ el.innerHTML=`<div class="g-track">${one}${one.replace(/class="g-tile g-pst"/g,'class="g-tile g-pst" tabindex="-1" aria-hidden="true"')}</div>`};
+wallRow($("#g-r1"),W1);wallRow($("#g-r2"),W2);
+/* work */
+let cur="all";
+function renderWork(){
+ $("#g-tabs").innerHTML=[["all","All"],...CATS.map(c=>[c[0],c[1]])].map(c=>`<button aria-pressed="${c[0]===cur}" data-c="${c[0]}">${c[1]}</button>`).join("");
+ $$("#g-tabs button").forEach(b=>b.onclick=()=>setCat(b.dataset.c));
+ const L=cur==="all"?CATS:CATS.filter(c=>c[0]===cur);
+ $("#g-wk").innerHTML=L.map((c,n)=>`<div class="g-cat g-rv"><div class="g-ch"><h3>${c[1]}</h3><span>${String(CATS.indexOf(c)+1).padStart(2,"0")}</span></div><div class="g-grid g-g-${c[3]}">${P.filter(p=>p.cat===c[0]).map(p=>`<button class="g-tile g-card" data-i="${p.i}" data-cur="Open">${media(p)}<span class="g-cp">${p.title}</span></button>`).join("")}</div></div>`).join("");
+ observe();
+}
+function setCat(c,scroll){cur=c;renderWork();if(scroll)$("#g-work").scrollIntoView({behavior:"smooth"})}
+/* modal */
+let last;
+function openP(i){const p=P[i];last=document.activeElement;
+ $("#g-mb").innerHTML=`<div class="g-tile">${media(p)}</div><div class="g-mi"><button class="g-pill" id="g-cl" style="float:right">Close ✕</button><span class="g-eye">${p.group}</span><h3>${p.title}</h3><p>${p.desc||"Add a short description of this project here: the brief, the idea behind the design and the result."}</p><div class="g-note">Placeholder. Add <b>image</b> and <b>desc</b> to this project in the content block at the top of the script.</div></div>`;
+ $("#g-modal").classList.add("g-on");document.body.style.overflow="hidden";$("#g-cl").focus();$("#g-cl").onclick=closeP}
+function closeP(){$("#g-modal").classList.remove("g-on");document.body.style.overflow="";last&&last.focus()}
+document.addEventListener("click",e=>{const t=e.target.closest(".g-tile[data-i]");if(t)openP(+t.dataset.i);if(e.target.id==="g-modal")closeP()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#g-modal.g-on"))closeP()});
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("g-in");io.unobserve(e.target)}}),{threshold:.12});
+function observe(){$$(".g-rv:not(.g-in)").forEach(el=>io.observe(el))}
+renderWork();observe();
+
+})();
+</script>
+<script>
+(function(){const b=document.body,T0=document.title;
+/* ---- EDIT THE TEXT FOR EACH TOOL PAGE HERE ---- */
+const TP={
+ "photoshop":{n:"Adobe Photoshop",s:"Ps",c:"#31a8ff",tag:"Image editing & composition",d:"Adobe Photoshop is an image editing and compositing application.",uses:["Photo editing and retouching","Poster and social media visuals","Mockups and compositions"],u:"https://www.adobe.com/products/photoshop.html"},
+ "coreldraw":{n:"CorelDRAW",s:"Cd",c:"#6fbe44",tag:"Vector layouts & print artwork",d:"CorelDRAW is a vector graphics application for logos, layouts and print-ready artwork.",uses:["Logos and vector artwork","Print layouts","Visiting cards and stationery"],u:"https://www.coreldraw.com/"},
+ "illustrator":{n:"Adobe Illustrator",s:"Ai",c:"#ff9a00",tag:"Vector design & illustration",d:"Adobe Illustrator is a vector design tool for logos, icons and illustration.",uses:["Logo and brand identity design","Vector illustrations","Typography and icons"],u:"https://www.adobe.com/products/illustrator.html"},
+ "canva":{n:"Canva",s:"Ca",c:"#00c4cc",tag:"Quick layouts & graphics",d:"Canva is an online design platform for creating layouts and graphics quickly.",uses:["Social media designs","Quick layouts and presentations","Visual drafts"],u:"https://www.canva.com/"},
+ "ai-tools":{n:"AI Tools",s:"✦",c:"#c8a8ff",tag:"Exploring ideas faster",d:"AI tools help explore ideas, references and visual directions.",uses:["Concept and reference exploration","Visual idea sketching","Supporting the creative workflow"],u:""}};
+/* ---- ADD YOUR WORKS HERE: {title:"Poster name",desc:"About this work",image:"images/file.jpg"} ---- */
+const WORKS={"photoshop":[],"coreldraw":[],"illustrator":[],"canva":[],"ai-tools":[]};
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function works(slug,t){const short=t.n.replace("Adobe ","");
+ const list=WORKS[slug]&&WORKS[slug].length?WORKS[slug]:[1,2,3].map(n=>({title:short+" Work 0"+n,desc:"Add a description of this work here: the brief, your idea and the result."}));
+ return list.map(x=>`<figure class="tp-wc"><div class="tp-pic">${x.image?`<img src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy">`:`<b aria-hidden="true">${t.s}</b><small>Placeholder · add your image</small>`}</div><h3>${esc(x.title)}</h3><p>${esc(x.desc||"")}</p></figure>`).join("")}
+const ORDER=["photoshop","coreldraw","illustrator","canva","ai-tools"];
+window.__toolPage=function(slug){const t=TP[slug],el=document.getElementById("toolpage");if(!t||!el)return false;
+ el.style.setProperty("--c",t.c);
+ el.innerHTML=`<div class="tp-w"><a class="tp-back" href="${window.__fromAbout?"#about":"#tools"}">← Back to toolkit</a>
+ <div class="tp-head"><i class="tp-ic" aria-hidden="true">${t.s}</i><div><span class="tp-eye">Software &amp; Tools</span><h1 class="tp-h">${t.n}</h1><p class="tp-tag">${t.tag}</p></div></div>
+ <p class="tp-d">${t.d}</p>
+ <div class="tp-g one"><div><h2>How I use it</h2><ul>${t.uses.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+ </div>
+ <div class="tp-works"><h2>Work made with ${t.n}</h2><div class="tp-wg">${works(slug,t)}</div></div>
+ ${t.u?`<a class="tp-link" href="${t.u}" target="_blank" rel="noopener noreferrer">Visit ${t.n} ↗</a>`:""}
+ <div class="tp-more" role="group" aria-label="Other tools">${ORDER.filter(k=>k!==slug).map(k=>`<a href="#tool-${k}" style="--c:${TP[k].c}"><i aria-hidden="true">${TP[k].s}</i>${TP[k].n}</a>`).join("")}</div>
+ <p class="tp-ft">© 2026 Krishna Thummar. All rights reserved.</p></div>`;
+ document.title=t.n+" — Krishna Thummar";return true};
+function r(){const h=location.hash.slice(1),was=b.classList.contains("sub")||b.classList.contains("csub")||b.classList.contains("tsub");
+ const isT=h.indexOf("tool-")===0&&window.__toolPage(h.slice(5));
+ if(h==="about"||h==="contact"||isT){b.classList.toggle("sub",h==="about");b.classList.toggle("csub",h==="contact");b.classList.toggle("tsub",!!isT);if(!isT)document.title=T0;scrollTo(0,0);if(h==="about"&&window.__kit){window.__kit=false;setTimeout(()=>{const k=document.getElementById("ab-toolkit");k&&k.scrollIntoView({block:"center"})},80)}}
+ else if(was){b.classList.remove("sub","csub","tsub");document.title=T0;if(window.ScrollTrigger)ScrollTrigger.refresh();const t=h&&document.getElementById(h);t?t.scrollIntoView():scrollTo(0,0)}}
+document.addEventListener("click",e=>{if(e.target.closest("a.ab-t"))window.__fromAbout=true;else if(e.target.closest("a.tool"))window.__fromAbout=false;else if(e.target.closest("#toolpage .tp-back")&&window.__fromAbout){window.__fromAbout=false;window.__kit=true}});
+addEventListener("hashchange",r);r()})();
+</script>
+<script>
+(function(){const els=document.querySelectorAll("#about .ar");if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("in"));return}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))})();
+</script>
+<script>
+(function(){const S=document.getElementById("contact");if(!S)return;
+const F=S.querySelector("#cp-form"),st=S.querySelector(".cp-st");
+const ENDPOINT="";/* PASTE your form service URL here (e.g. https://formspree.io/f/xxxxxxxx). Until then the form opens your email app and never claims "sent". */
+const MAIL="krishna475378@gmail.com";
+function say(t,k){st.textContent=t;st.dataset.k=k||""}
+if(F){const btn=F.querySelector(".cp-send");
+F.addEventListener("submit",async e=>{e.preventDefault();
+ const d=new FormData(F),v=k=>String(d.get(k)||"").trim();
+ F.querySelectorAll("[aria-invalid]").forEach(x=>x.removeAttribute("aria-invalid"));
+ const bad=[];["fn","ln","sb"].forEach(k=>{if(!v(k))bad.push(k)});
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("em")))bad.push("em");
+ if(v("ms").length<10)bad.push("ms");
+ if(bad.length){bad.forEach(k=>F.elements[k].setAttribute("aria-invalid","true"));F.elements[bad[0]].focus();
+  say(bad.includes("em")&&v("em")?"Please enter a valid email address.":bad.includes("ms")&&v("ms")?"Please write a message of at least 10 characters.":"Please fill in all the fields.","err");return}
+ if(v("_gotcha"))return;
+ const p={name:v("fn")+" "+v("ln"),email:v("em"),subject:v("sb"),message:v("ms")};
+ if(!ENDPOINT){say("This form isn’t connected to a sending service yet, so I’m opening your email app instead.","err");
+  location.href="mailto:"+MAIL+"?subject="+encodeURIComponent(p.subject)+"&body="+encodeURIComponent("Name: "+p.name+"\nEmail: "+p.email+"\n\n"+p.message);return}
+ btn.disabled=true;say("Sending…");
+ try{const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(p)});
+  if(!r.ok)throw 0;F.reset();say("✓ Thank you, your message has been sent.","ok")}
+ catch(_){say("Sorry, your message couldn’t be sent. Please try again or email "+MAIL+".","err")}
+ btn.disabled=false})}
+const c=S.querySelector(".cp-copy"),ok=S.querySelector(".cp-ok"),mail="krishna475378@gmail.com";
+if(c)c.addEventListener("click",async()=>{let done=false;
+ try{await navigator.clipboard.writeText(mail);done=true}catch(e){const t=document.createElement("textarea");t.value=mail;t.style.cssText="position:fixed;opacity:0";document.body.appendChild(t);t.select();try{done=document.execCommand("copy")}catch(_){}t.remove()}
+ ok.textContent=done?"Copied!":"Couldn’t copy — please select the email";c.classList.toggle("on",done);c.textContent=done?"Copied":"Copy";
+ clearTimeout(c._t);c._t=setTimeout(()=>{ok.textContent="";c.classList.remove("on");c.textContent="Copy"},2200)});
+})();
+</script>
+<script>
+(function(){
+const COLL=[["Bold & Vibrant",[["Red","#E63946"],["Orange","#FF7A1A"],["Yellow","#FFD60A"],["Electric Blue","#1F6FFF"],["Purple","#7B2FF7"],["Hot Pink","#FF2E93"],["Lime Green","#B6F500"]]],
+["Soft & Pastel",[["Baby Pink","#F8C8DC"],["Lavender","#CDB8F0"],["Mint","#BDEBD3"],["Peach","#FFCDB2"],["Sky Blue","#BFE3F8"],["Butter Yellow","#FFF1A8"]]],
+["Earthy & Natural",[["Terracotta","#C8643C"],["Olive Green","#6B7A3A"],["Rust","#A5461F"],["Sand","#D9C6A0"],["Chocolate Brown","#4A2C1D"],["Warm Beige","#E8DCC8"]]],
+["Elegant & Luxury",[["Burgundy","#7A1F2E"],["Emerald","#0F6B4F"],["Navy","#13294B"],["Champagne","#F0DFC0"],["Charcoal","#2B2B2E"],["Gold","#C9A24B"]]],
+["Modern & Minimal",[["Black","#111111"],["White","#FFFFFF"],["Grey","#8A8A8A"],["Cream","#F3EFE5"],["Taupe","#8B7E74"],["Muted Blue-Grey","#9AA5B1"]]],
+["Creative & Experimental",[["Coral","#FF6F61"],["Teal","#0FA3A3"],["Cobalt Blue","#0047AB"],["Magenta","#D5128E"],["Violet","#6A3DE8"],["Mustard","#E8B40C"]]]];
+/* ready-made themes: name, collection, paper, ink, button accent, decorative accent */
+const T=[["Sunburst",0,"#FFF6E5","#1A1209","#FF7A1A","#1F6FFF"],["Electric Pop",0,"#F7F3FF","#140A2E","#7B2FF7","#FF2E93"],["Lime Punch",0,"#F6FFE0","#0F1A00","#E63946","#7B2FF7"],
+["Candy Cloud",1,"#FFF5F8","#3A2A3F","#E88AAE","#9B86D9"],["Mint Breeze",1,"#F2FBF6","#1F3A33","#4DB68A","#F2A28C"],["Peach Fizz",1,"#FFF7F0","#4A2E26","#F08A6A","#6DB3DE"],
+["Terracotta",2,"#F4EBDD","#2E1B12","#C8643C","#6B7A3A"],["Olive Grove",2,"#F1EEDF","#2A2F17","#6B7A3A","#C8643C"],["Rust & Sand",2,"#EFE4CF","#3A1F12","#A5461F","#4A2C1D"],
+["Burgundy Gold",3,"#F5EFE6","#2B0F16","#7A1F2E","#C9A24B"],["Emerald Noir",3,"#F2F0E8","#0B2A22","#0F6B4F","#C9A24B"],["Navy Champagne",3,"#F6EFE0","#0F1F3A","#13294B","#C9A24B"],
+["Mono",4,"#FFFFFF","#111111","#111111","#8A8A8A"],["Cream & Taupe",4,"#F3EFE5","#2B2622","#8B7E74","#A9B4A5"],["Soft Grey",4,"#F2F2F0","#1E1E20","#5E6A78","#9AA5B1"],
+["Coral Teal",5,"#FFF4EE","#10302F","#FF6F61","#0FA3A3"],["Cobalt Magenta",5,"#F1F4FF","#0A1A44","#0047AB","#D5128E"],["Violet Mustard",5,"#F7F2FF","#1F1147","#6A3DE8","#E8B40C"]];
+const ROLES=[["bg","Backgrounds"],["head","Headings"],["body","Body text"],["btn","Buttons"],["border","Borders"],["deco","Decorative elements"]];
+const ORIG={D:{bg:"#0c0c0e",head:"#f3f1ec",body:"#a3a19b",btn:"#ff5a36",border:"#2a2a30",deco:"#c8ff3d"},L:{bg:"#F3EFE5",head:"#171717",body:"#5f5a50",btn:"#A83225",border:"#d9d2c1",deco:"#A83225"}};
+/* colour helpers */
+const h2r=h=>{h=h.replace("#","");if(h.length==3)h=[...h].map(x=>x+x).join("");const n=parseInt(h,16);return[n>>16&255,n>>8&255,n&255]};
+const r2h=a=>"#"+a.map(x=>Math.round(Math.max(0,Math.min(255,x))).toString(16).padStart(2,"0")).join("");
+const lum=h=>{const[a,b,c]=h2r(h).map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});return .2126*a+.7152*b+.0722*c};
+const cr=(a,b)=>{const x=lum(a),y=lum(b);return(Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+const mix=(a,b,t)=>{const x=h2r(a),y=h2r(b);return r2h(x.map((v,i)=>v+(y[i]-v)*t))};
+const fix=(c,bg,min)=>{const to=lum(bg)>.5?"#000000":"#ffffff";let t=0,o=c;while(cr(o,bg)<min&&t<1){t+=.06;o=mix(c,to,t)}return o};
+const onc=c=>cr(c,"#ffffff")>=cr(c,"#111111")?"#ffffff":"#111111";
+const derive=th=>{const[,,p,k,a,b]=th,dk=mix(k,"#000000",.25);return{L:{bg:p,head:k,body:mix(k,p,.38),btn:a,border:mix(k,p,.82),deco:b},D:{bg:dk,head:p,body:mix(p,dk,.35),btn:a,border:mix(p,dk,.82),deco:b}}};
+const surf=(R,ov)=>{const r=Object.assign({},R,ov),bg=r.bg,head=fix(r.head,bg,7),body=fix(r.body,bg,4.5),btn=fix(r.btn,bg,3),deco=fix(r.deco,bg,2.2);
+ return{bg,head,body,btn,deco,border:r.border,on:onc(btn),on2:onc(deco),card:mix(bg,"#ffffff",lum(bg)>.5?.55:.07),bg2:mix(bg,head,.07),bg3:mix(bg,head,.12)}};
+/* state */
+let st={t:-1,m:"mixed",ov:{}};
+try{const s=JSON.parse(localStorage.getItem("kt-colours")||"null");if(s&&typeof s==="object")st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem("kt-colours",JSON.stringify(st))}catch(e){}apply();sync()};
+const VARS=["--bg","--bg2","--line","--tx","--mut","--ac","--ac2","--on","--on2","--s-bg","--s-fg","--s-mut","--s-ln","--s-card","--s-bg2","--s-bg3","--s-ac","--s-deco","--s-on","--s-hb","--s-hbon"];
+const ORIG3=[0xff5a36,0xf3f1ec,0xc8ff3d,0xf3f1ec,0x888888];
+function three(ds){try{if(typeof objs==="undefined")return;const c=ds?[ds.btn,ds.head,ds.deco,ds.head,ds.body]:ORIG3;objs.forEach((o,i)=>o.material.color.set(c[i]));pl.color.set(ds?ds.btn:0xff5a36)}catch(e){}}
+let eff=null;
+function apply(){const s=document.documentElement.style;VARS.forEach(v=>s.removeProperty(v));eff=null;
+ const custom=st.t>=0||Object.keys(st.ov).length||st.m!=="mixed";
+ if(!custom){three(null);return}
+ const B=st.t>=0?derive(T[st.t]):ORIG,dk=st.m==="light"?B.L:B.D,lt=st.m==="dark"?B.D:B.L;
+ const d=surf(dk,st.ov),l=surf(lt,st.ov);eff=st.m==="dark"?d:l;
+ const set=(o)=>Object.entries(o).forEach(([k,v])=>s.setProperty(k,v));
+ set({"--bg":d.bg,"--bg2":d.bg2,"--line":d.border,"--tx":d.head,"--mut":d.body,"--ac":d.btn,"--ac2":d.deco,"--on":d.on,"--on2":d.on2});
+ set({"--s-bg":l.bg,"--s-fg":l.head,"--s-mut":l.body,"--s-ln":l.border,"--s-card":l.card,"--s-bg2":l.bg2,"--s-bg3":l.bg3,"--s-ac":l.btn,"--s-deco":l.deco,"--s-on":l.on,"--s-hb":l.btn,"--s-hbon":l.on});
+ three(d)}
+/* UI */
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const btn=el("button",null,'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.7 0 2-1.2 1.4-2.2-.7-1.2.1-2.8 1.6-2.8H17a4 4 0 0 0 4-4c0-4.4-4-9-9-9z"/><circle cx="7.5" cy="11" r="1.1"/><circle cx="10.5" cy="7" r="1.1"/><circle cx="15.5" cy="7.5" r="1.1"/></svg>Colours');
+btn.id="thb";btn.type="button";btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","thp");
+const P=el("div");P.id="thp";P.hidden=true;P.setAttribute("role","dialog");P.setAttribute("aria-label","Colour studio");
+P.innerHTML='<button class="thx" type="button">Close</button><h3>Colour Studio</h3><p>Preview any theme, then mix your own colours. Nothing is chosen for you.</p><div class="thm" role="group" aria-label="Mode"><button type="button" data-m="mixed">Mixed</button><button type="button" data-m="light">Light</button><button type="button" data-m="dark">Dark</button></div><div id="thth"></div><h4>Custom colours</h4><div id="thro"></div><div class="tha"><button type="button" id="thsur">Surprise me</button><button type="button" id="thclr">Clear custom</button><button type="button" id="thorig">Original</button></div>';
+document.body.append(btn,P);
+const q=s=>P.querySelector(s),th=q("#thth");
+COLL.forEach((c,ci)=>{th.append(el("h4",null,c[0]));const g=el("div","thg");T.forEach((t,i)=>{if(t[1]!==ci)return;const b=el("button","tht",`<i><b style="background:${t[2]}"></b><b style="background:${t[3]}"></b><b style="background:${t[4]}"></b><b style="background:${t[5]}"></b></i>${t[0]}`);b.type="button";b.dataset.t=i;b.onclick=()=>{st.t=i;save()};g.append(b)});th.append(g)});
+const rows=ROLES.map(([k,l])=>{const r=el("div","thr",`<span>${l}</span><input type="color" aria-label="${l} colour"><button type="button" class="thpal" aria-expanded="false">Palettes</button>`);
+ const tray=el("div","thtray",COLL.map(c=>`<b>${c[0]}</b><div>`+c[1].map(s=>`<button type="button" class="thsw" style="background:${s[1]}" title="${s[0]}" aria-label="${s[0]}" data-c="${s[1]}"></button>`).join("")+"</div>").join(""));tray.hidden=true;
+ const inp=r.querySelector("input");inp.oninput=()=>{st.ov[k]=inp.value;save()};
+ r.querySelector(".thpal").onclick=e=>{tray.hidden=!tray.hidden;e.currentTarget.setAttribute("aria-expanded",String(!tray.hidden))};
+ tray.onclick=e=>{const b=e.target.closest(".thsw");if(b){st.ov[k]=b.dataset.c;save()}};
+ q("#thro").append(r,tray);return{k,inp}});
+function sync(){P.querySelectorAll(".thm button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.m===st.m)));
+ th.querySelectorAll(".tht").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.t===st.t)));
+ const B=st.t>=0?derive(T[st.t]):ORIG,S=st.m==="dark"?B.D:B.L;rows.forEach(r=>{r.inp.value=(eff||{})[r.k]&&r.k!=="border"?eff[r.k]:(st.ov[r.k]||S[r.k])})}
+P.querySelectorAll(".thm button").forEach(b=>b.onclick=()=>{st.m=b.dataset.m;save()});
+q("#thorig").onclick=()=>{st={t:-1,m:"mixed",ov:{}};save()};
+q("#thclr").onclick=()=>{st.ov={};save()};
+q("#thsur").onclick=()=>{st.t=Math.floor(Math.random()*T.length);st.m=["mixed","light","dark"][Math.floor(Math.random()*3)];st.ov={};save()};
+const open=o=>{P.hidden=!o;btn.setAttribute("aria-expanded",String(o));if(o)q(".thx").focus();else btn.focus()};
+btn.onclick=()=>open(P.hidden);q(".thx").onclick=()=>open(false);
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!P.hidden)open(false)});
+apply();sync();
+})();
+</script>
+</body>
+</html>
